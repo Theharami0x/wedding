@@ -1,0 +1,233 @@
+.gallery {
+  padding: clamp(50px, 7vw, 100px) 6vw;
+  text-align: center;
+  background: #fbf6eb;
+  color: #493c37;
+}
+#festivities {
+  background: #f3e7df;
+}
+.gallery-heading {
+  max-width: 690px;
+  margin: 0 auto 34px;
+}
+.floral {
+  color: #976e36;
+  font-size: 1.6rem;
+}
+.gallery h2 {
+  font:
+    400 clamp(2.7rem, 5.7vw, 5.5rem) / 1.06 Georgia,
+    serif;
+  color: #663448;
+  letter-spacing: -0.055em;
+  margin: 10px 0 18px;
+}
+.gallery-heading p {
+  font:
+    normal clamp(1.04rem, 1.6vw, 1.25rem) / 1.7 Georgia,
+    serif;
+  margin: 0;
+  text-wrap: pretty;
+}
+.album {
+  max-width: 940px;
+  margin: auto;
+}
+.slide-track {
+  --gutter: clamp(12px, 2vw, 24px);
+  display: flex;
+  flex-direction: row;
+  gap: var(--gutter);
+  padding-block: 33px 40px;
+  position: relative;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+
+  cursor: grab;
+}
+.slide-track::-webkit-scrollbar {
+  display: none;
+}
+.slide-track[data-dragging="true"] {
+  scroll-snap-type: none;
+  cursor: grabbing;
+  user-select: none;
+}
+.slide {
+  flex: 0 0 80%;
+  min-width: 0;
+  border: 1px solid #cfb99b;
+  border-radius: 5px;
+  background: linear-gradient(120deg, #fffdf6, #f8ecdb);
+  box-shadow: 0 5px 12px #52372314;
+  transform: translateY(14px) scale(0.97);
+  opacity: 0.84;
+  transition:
+    transform 0.48s ease,
+    box-shadow 0.48s ease,
+    opacity 0.48s ease;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  padding: 10px;
+  align-items: center;
+}
+.slide img {
+  width: 100%;
+  height: clamp(275px, 34vw, 390px);
+  object-fit: cover;
+  pointer-events: none;
+}
+.caption {
+  padding: clamp(20px, 3.4vw, 54px);
+}
+.caption h3 {
+  color: #673748;
+  font:
+    400 clamp(2rem, 3.7vw, 3.9rem) / 1.1 Georgia,
+    serif;
+  margin: 0 0 12px;
+  letter-spacing: -0.045em;
+}
+.caption time {
+  font:
+    500 0.85rem/1.6 system-ui,
+    sans-serif;
+  color: #735431;
+}
+.caption p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin: 10px 0;
+}
+.gallery-controls {
+  display: flex;
+  gap: 22px;
+  justify-content: center;
+  align-items: center;
+  margin: 24px 0 12px;
+  color: #633747;
+}
+.gallery-controls span {
+  font:
+    0.85rem system-ui,
+    sans-serif;
+  letter-spacing: 0.1em;
+}
+.gallery-controls button {
+  width: 46px;
+  height: 46px;
+  border: 1px solid #b89980;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 1.4rem;
+}
+.gallery-controls button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+.gallery small {
+  color: #715c50;
+}
+@media (max-width: 650px) {
+  .slide {
+    grid-template-columns: 1fr;
+    align-content: start;
+  }
+  .slide img {
+    height: clamp(230px, 65vw, 380px);
+  }
+  .gallery-heading {
+    margin-bottom: 24px;
+  }
+  .caption {
+    padding: 18px;
+  }
+}
+
+.slide-track::before,
+.slide-track::after {
+  content: "";
+  flex: 0 0 calc(10% - var(--gutter));
+}
+.slide[data-active="true"] {
+  transform: translateY(-12px);
+  opacity: 1;
+  box-shadow: 0 17px 24px -12px #563c3470;
+}
+.slide img {
+  border-radius: 3px;
+}
+.caption h3 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+}
+.caption::before {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 1px;
+  background: #be9870;
+  margin: 0 auto 15px;
+}
+.gallery-controls {
+  margin-top: 0;
+}
+@media (max-width: 650px) {
+  .gallery {
+    padding-inline: 3vw;
+  }
+  .gallery-heading {
+    padding-inline: 4vw;
+  }
+  .caption p {
+    font-size: 1rem;
+  }
+  .slide img {
+    height: clamp(195px, 56vw, 320px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide {
+    transition: none;
+  }
+}
+
+/* Fine double borders and warm shadows echo the invitation stationery. */
+#festivities .slide {
+  position: relative;
+  border: 1px solid #b79461;
+  border-radius: 10px;
+  padding: 15px;
+  background: radial-gradient(ellipse at top right, #fff9ea, transparent 65%), #f8ebdc;
+  box-shadow: inset 0 0 0 3px #fff9ed, inset 0 0 0 4px #d6bd96,
+    0 6px 14px -7px #4e30294d;
+}
+#festivities .slide[data-active="true"] {
+  box-shadow: inset 0 0 0 3px #fff9ed, inset 0 0 0 4px #c7a56e,
+    0 8px 12px -8px #40201d75, 0 23px 34px -15px #552c2a80;
+}
+#festivities .slide img {
+  border-radius: 60px 60px 3px 3px / 32px 32px 3px 3px;
+  outline: 1px solid #b99a69;
+  outline-offset: 2px;
+}
+#festivities .caption::before {
+  content: "❦";
+  width: auto;
+  height: auto;
+  color: #99713f;
+  background: transparent;
+  font: 1.6rem/1 Georgia, serif;
+  margin-bottom: 9px;
+}
+#festivities .caption time {
+  display: inline-block;
+  border-block: 1px solid #d6ba94;
+  padding: 6px 4px;
+  font-variant-numeric: tabular-nums;
+}

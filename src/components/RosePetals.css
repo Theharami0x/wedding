@@ -1,0 +1,49 @@
+.rose-rain {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 5;
+}
+.rose-rain span {
+  position: absolute;
+  top: -30px;
+  animation: petal-descent var(--fall) linear var(--delay) infinite;
+}
+.rose-rain i {
+  display: block;
+  width: var(--size);
+  height: calc(var(--size) * 1.35);
+  border-radius: 65% 38% 62% 30%;
+  background: radial-gradient(
+    ellipse at 73% 20%,
+    #f4bcc3,
+    #c87489 66%,
+    #98485e
+  );
+  opacity: 0.58;
+  animation: petal-turn 4.3s ease-in-out var(--delay) infinite alternate;
+}
+@keyframes petal-descent {
+  to {
+    transform: translate(var(--drift), calc(100dvh + 60px));
+  }
+}
+@keyframes petal-turn {
+  from {
+    transform: rotate(-40deg) rotateY(12deg);
+  }
+  to {
+    transform: rotate(145deg) rotateY(68deg);
+  }
+}
+@media (max-width: 600px) {
+  .rose-rain span:nth-child(3n) {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rose-rain {
+    display: none;
+  }
+}

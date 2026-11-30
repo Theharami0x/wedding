@@ -1,0 +1,59 @@
+.venue {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  align-items: center;
+  gap: 5vw;
+  background: #203b32;
+  color: #fff5df;
+  padding: clamp(38px, 7vw, 100px) 8vw;
+}
+.venue h2 {
+  font-size: clamp(2.8rem, 5vw, 5.6rem);
+  font-weight: normal;
+  letter-spacing: -0.06em;
+  margin: 12px 0;
+}
+.venue p {
+  line-height: 1.6;
+}
+.venue small {
+  display: block;
+  color: #e3caa1;
+}
+.venue a {
+  display: inline-block;
+  margin-top: 21px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #ccb28c;
+  color: #fae5c0;
+}
+.venue iframe {
+  width: 100%;
+  height: clamp(270px, 30vw, 420px);
+  border: 5px solid #f2e7cf;
+  outline: 1px solid #be9c69;
+  background: #f4ecdf;
+}
+@media (max-width: 700px) {
+  .venue {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+.palace-exterior {
+  width: 100%;
+  height: clamp(250px, 32vw, 420px);
+  object-fit: cover;
+  border: 1px solid #bda67e;
+}
+.venue a {
+  padding: 12px 23px;
+  background: #f2dfb9;
+  color: #233a30;
+  border: 1px solid #c7af83;
+  border-radius: 2px;
+}
+.venue iframe {
+  grid-column: 1 / -1;
+  height: 280px;
+}

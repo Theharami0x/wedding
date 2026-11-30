@@ -1,0 +1,48 @@
+.countdown {
+  background: #253b32;
+  color: #f5e6ca;
+  display: flex;
+  gap: 4vw;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 6vw;
+}
+.countdown h2 {
+  font:
+    italic normal clamp(1.6rem, 3vw, 2.8rem) / 1.2 Georgia,
+    serif;
+  margin: 0;
+}
+.countdown [role="timer"] {
+  display: flex;
+  gap: clamp(12px, 3vw, 42px);
+  text-align: center;
+}
+.countdown span {
+  display: grid;
+  gap: 4px;
+  min-width: 3ch;
+}
+.countdown strong {
+  font:
+    normal clamp(2rem, 4vw, 3.5rem) / 1 Georgia,
+    serif;
+  font-variant-numeric: tabular-nums;
+}
+.countdown small {
+  font:
+    0.75rem system-ui,
+    sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ecd09f;
+}
+@media (max-width: 600px) {
+  .countdown {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .countdown [role="timer"] {
+    gap: 7vw;
+  }
+}
