@@ -135,9 +135,6 @@ export default function CardDeck({ id, collection }) {
           </button>
         </div>
       </div>
-      {id === "festivities" && wedding.demo && (
-        <small>Sample celebration dates</small>
-      )}
     </section>
   );
 }

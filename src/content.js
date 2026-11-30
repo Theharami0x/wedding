@@ -6,7 +6,7 @@ export const wedding = {
   date: "2027-01-12",
   localTime: "18:30",
   venue: "Royal Palace",
-  address: "Samode, Jaipur, Rajasthan",
+  address: " Sehore, Madhya Pradesh",
   mapQuery: " The Royal Palace Garden ,station rd , sehore, madhya pradesh, India",
 };
 export function formatDate(value) {

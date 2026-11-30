@@ -20,7 +20,6 @@ export default function Venue() {
             new Date(wedding.date + "T" + wedding.localTime + ":00+05:30"),
           )}
         </p>
-        {wedding.demo && <small>Sample venue &amp; schedule</small>}
         <a
           href={"https://www.google.com/maps/dir/?api=1&destination=" + query}
           target="_blank"
@@ -33,7 +32,7 @@ export default function Venue() {
         className="palace-exterior"
         src="/photos/samode-palace.jpg"
         loading="lazy"
-        alt="Samode Palace overlooking its formal garden"
+        alt="The Royal Palace  overlooking its formal garden"
       />
       <iframe
         title={"Google Map of " + wedding.venue}
