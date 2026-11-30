@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "VITE_");
   const page = new URL(env.VITE_SITE_URL || defaultOrigin).href;
   const image = new URL("photos/you-are-invited.jpg", page).href;
-  const description = `Join ${wedding.first} and ${wedding.second} on ${formatDate(wedding.date)} at ${wedding.venue}, Jaipur, to celebrate their wedding.`;
+  const description = `Join ${wedding.first} and ${wedding.second} on ${formatDate(wedding.date)} at ${wedding.venue}, Sehore, to celebrate their wedding.`;
   const title = `${wedding.first} & ${wedding.second} | You Are Invited`;
 
   return {
