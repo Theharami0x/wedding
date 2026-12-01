@@ -34,13 +34,7 @@ export default function Venue() {
         loading="lazy"
         alt="The Royal Palace  overlooking its formal garden"
       />
-      <iframe
-        title={"Google Map of " + wedding.venue}
-        src={"https://maps.google.com/maps?q=" + query + "&z=15&output=embed"}
-        loading="lazy"
-        referrerPolicy="no-referrer-when-downgrade"
-        allowFullScreen
-      />
+      
     </section>
   );
 }
