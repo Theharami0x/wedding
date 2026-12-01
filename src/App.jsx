@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { Analytics } from "@vercel/analytics/next"
 import Hero from "./components/Hero";
 import Countdown from "./components/Countdown";
 import RosePetals from "./components/RosePetals";
@@ -32,7 +31,6 @@ export default function App() {
           <a href="#invitation">Back to invitation</a>
         </footer>
       )}
-      <Analytics/>
     </>
   );
 }
