@@ -1,6 +1,6 @@
 // Editable demonstration details. Set demo to false after confirming the schedule.
 export const wedding = {
-  first: "Sohan",
+  first: "Noah",
   second: "Esha",
   demo: true,
   date: "2027-01-12",
